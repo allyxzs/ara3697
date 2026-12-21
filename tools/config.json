@@ -1,0 +1,33 @@
+{
+ "n": 3697,
+ "name": "Place Memory & Travel Journals Bearing & Waypoint Calculator",
+ "function": "works bearings for journal places from your own north/east offsets: distance, true and magnetic bearing, pace count",
+ "palette": "#c084fc",
+ "layout": "pilltop",
+ "port": 36970,
+ "defaults": [
+  12.0,
+  9.0,
+  16.0,
+  0.75
+ ],
+ "result": [
+  15.0,
+  36.87,
+  20.87,
+  20000.0
+ ],
+ "inputs": [
+  "North offset (km)",
+  "East offset (km)",
+  "Magnetic declination (deg, east +)",
+  "Pace length (m)"
+ ],
+ "outputs": [
+  "Straight-line distance (km)",
+  "True bearing (deg)",
+  "Magnetic bearing (deg)",
+  "Paces to walk it"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 108 #c084fc60 108 26 72 26 46 A34 34 0 1 1 94 46 #c084fc94 72 60 108 60 108Z\" fill=\"#c084fc\"/><circle cx=\"60\" cy=\"46\" r=\"14\" fill=\"#0b0f14\"/></svg>"
+}
